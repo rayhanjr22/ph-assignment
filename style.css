@@ -1,0 +1,73 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f6fa;
+  color: #222;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero {
+  width: 100%;
+  height: 100vh;
+  background: url('Assets/Hero-bg.png');
+  background-color: #f4f5f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  text-align: center;
+  padding: 20px;
+}
+.nav {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  font-weight: bold;
+  color: #4c5cff;
+  font-size: 20px;
+}
+
+.signup-btn {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  background: #4c5cff;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background: #3646d1;
+}
+.content h1 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.focus-btn {
+  background: #4c5cff;
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.focus-btn:hover {
+  background: #3646d1;
+}
